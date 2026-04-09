@@ -1,0 +1,14 @@
+[tools]
+rust = "stable"
+
+[tasks.build]
+run = "cargo build --release"
+description = "Build noteframe binary"
+
+[tasks.post]
+run = "cargo run --release -- post"
+description = "Generate image(s) from a Markdown note"
+
+[tasks.install]
+run = "cargo install --path ."
+description = "Install noteframe to ~/.cargo/bin"

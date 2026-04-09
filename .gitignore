@@ -1,0 +1,13 @@
+# Rust build artifacts
+/target/
+
+# notes/ — ignore everything except the bundled example templates
+notes/*
+!notes/example-*.*
+
+# Editor/OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
